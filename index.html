@@ -167,7 +167,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
 .sv-steps span{display:flex;justify-content:space-between;gap:16px;font-weight:700;font-size:17px}
 .sv-steps small{font-size:14px;line-height:1.45;color:#DCE7F7}
 .dg-all{display:flex;flex-direction:column;gap:8px;margin-top:56px;padding-top:24px;border-top:1px solid rgba(148,163,184,0.25)}
-.dg-all a{display:flex;justify-content:space-between;gap:16px;text-decoration:none;font-family:'Oswald',sans-serif;font-weight:600;font-size:clamp(18px,1.6vw,22px);letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF}
+.dg-all a{display:flex;justify-content:flex-start;align-items:center;gap:14px;text-decoration:none;font-family:'Oswald',sans-serif;font-weight:600;font-size:clamp(18px,1.6vw,22px);letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF}
 .dg-all a span:last-child{color:#60A5FA;font-size:24px;line-height:1}
 .dg-all p{margin:0;font-size:15px;line-height:1.5;color:#AEBACB}
 .ts-wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:stretch}
@@ -279,7 +279,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
     </div>
   </section>
 
-  <section id="pat" data-screen-label="Process" style="position:relative;z-index:0;scroll-margin-top:72px;background:#FFFFFF;color:#0B1220;padding:72px 4% 80px">
+  <section id="pat" data-screen-label="Process" style="position:relative;z-index:0;scroll-margin-top:72px;background:#FFFFFF;color:#0B1220;padding:72px 4% calc(80px + clamp(48px,8vw,120px))">
     <div style="max-width:1360px;margin:0 auto">
       <div style="text-align:center;display:flex;flex-direction:column;gap:12px;margin-bottom:24px">
         <h2 style="margin:0;font-family:'Oswald',sans-serif;font-size:clamp(28px,3.4vw,46px);line-height:1.1;font-weight:700;letter-spacing:0.025em;text-transform:uppercase;color:#0B1220;text-wrap:balance">Вашиот пат до подобро движење</h2>
@@ -589,7 +589,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
               <span style="font-family:'Oswald',sans-serif;font-size:clamp(16px,1.3vw,19px);font-weight:600;color:#FFFFFF;overflow-wrap:anywhere">meridianmedikal@gmail.com</span>
             </span>
           </a>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=%D1%83%D0%BB.%20%D0%A1%D0%BB%D0%B8%D0%B2%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%206%D0%90%2C%20%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5%201000" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:16px;padding:22px 24px;background:#111827;border:2px solid #1E293B;border-radius:8px;color:#FFFFFF;min-width:0;box-shadow:0 10px 28px rgba(15,23,42,0.18);transition:all 0.3s ease" style-hover="--icbg:#1D4ED8;--icst:#FFFFFF;background:#152036;border-color:#38BDF8;transform:translateY(-4px);box-shadow:0 0 0 1px rgba(56,189,248,0.45),0 18px 36px rgba(37,99,235,0.3)">
+          <a href="https://maps.app.goo.gl/uUX6hR8nkphG4NMH9" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:16px;padding:22px 24px;background:#111827;border:2px solid #1E293B;border-radius:8px;color:#FFFFFF;min-width:0;box-shadow:0 10px 28px rgba(15,23,42,0.18);transition:all 0.3s ease" style-hover="--icbg:#1D4ED8;--icst:#FFFFFF;background:#152036;border-color:#38BDF8;transform:translateY(-4px);box-shadow:0 0 0 1px rgba(56,189,248,0.45),0 18px 36px rgba(37,99,235,0.3)">
             <span aria-hidden="true" style="flex:none;width:44px;height:44px;border-radius:8px;border:1px solid #1E3A8A;background:var(--icbg,#172554);transition:all 0.3s ease;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" style="stroke:var(--icst,#60A5FA);transition:stroke 0.3s ease" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span style="min-width:0;display:flex;flex-direction:column;gap:4px">
               <span style="font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#94A3B8">Адреса</span>
@@ -613,7 +613,11 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
       <div style="display:flex;flex-wrap:wrap;gap:40px clamp(32px,5vw,72px);padding-bottom:clamp(28px,3.5vw,44px);border-bottom:1px solid rgba(148,163,184,0.14)">
         <div style="flex:1.4 1 260px;min-width:240px;display:flex;flex-direction:column;gap:14px">
           <span style="font-family:'Oswald',sans-serif;font-size:20px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF">ПЗУ Меридијан Медикал</span>
-          <p style="margin:0;max-width:320px;font-size:15px;line-height:1.65;color:#94A3B8;text-wrap:pretty">Специјалистичка ординација за физикална терапија и рехабилитација, со голем успех од почетокот на 2006 година.</p>
+          <p style="margin:0;max-width:320px;font-size:15px;line-height:1.65;color:#94A3B8;text-wrap:pretty">Специјалистичка ординација за физикална терапија и рехабилитација</p>
+          <div style="display:flex;align-items:center;gap:12px;margin-top:6px">
+            <span style="font-family:'Oswald',sans-serif;font-size:38px;line-height:1;font-weight:700;color:#FFFFFF">20+</span>
+            <span style="font-family:'Oswald',sans-serif;font-size:13px;line-height:1.25;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF">години традиција <br>и доверба</span>
+          </div>
         </div>
         <div style="flex:1 1 160px;min-width:160px;display:flex;flex-direction:column;gap:16px">
           <span style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#60A5FA">Страници</span>
